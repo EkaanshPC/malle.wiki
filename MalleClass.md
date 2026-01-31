@@ -92,7 +92,7 @@ Maps runtime arguments to defined schemas according to the current parsing mode.
 
 ## Source
 
-[package/core/class.js](package/core/class.js)
+[package/core/class.js](https://github.com/EkaanshPC/malle/blob/main/package/core/class.js)
 
 
 
